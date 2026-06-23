@@ -42,7 +42,27 @@ Back to Dashboard
                 <td>{{ log[0] }}</td>
                 <td>{{ log[1] }}</td>
                 <td>{{ log[2] }}</td>
-                <td>{{ log[3] }}</td>
+                <td>
+
+                {% if log[3] == 'SUCCESS' %}
+
+                <span class="badge bg-success">
+
+                {{ log[3] }}
+
+                </span>
+
+                {% else %}
+
+                <span class="badge bg-danger">
+
+                {{ log[3] }}
+
+                </span>
+
+                {% endif %}
+
+                </td>
                 <td>{{ log[4] }}</td>
 
             </tr>

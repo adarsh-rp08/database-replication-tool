@@ -49,7 +49,27 @@ Back to Dashboard
 <td>{{ job[7] }}</td>
 <td>{{ job[8] }}</td>
 <td>{{ job[9] }}</td>
-<td>{{ job[4] }}</td>
+<td>
+
+{% if job[4] == 'SUCCESS' %}
+
+<span class="badge bg-success">
+
+{{ job[4] }}
+
+</span>
+
+{% else %}
+
+<span class="badge bg-danger">
+
+{{ job[4] }}
+
+</span>
+
+{% endif %}
+
+</td>
 <td>{{ job[2] }}</td>
 
 </tr>
